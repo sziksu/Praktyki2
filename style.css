@@ -1,0 +1,106 @@
+/*
+
+Theme Name: praktyki theme
+    
+*/
+
+body {
+    background-color: lightgray;
+    line-height: 1, 6;
+}
+
+header {
+    background-color: gray;
+    padding: 1rem;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 10px black;
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+nav {
+    display: flex;
+}
+
+.nav-list {
+    display: flex;
+    gap: 1rem;
+    list-style: none;
+}
+
+.nav-list a {
+    color: black;
+    text-decoration: none;
+    padding: 0.5rem 0.25rem;
+    border-left: 2px solid;
+    border-right: 2px solid;
+}
+
+.nav-list a:hover {
+    border-color: blue;
+}
+
+section {
+    background-color: gainsboro;
+    padding: 3rem 1rem;
+    text-align: center;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+#hero {
+    background-color: lightsteelblue;
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-co {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.hero-co h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+table {
+    margin: 0px auto;
+}
+
+tr,
+td {
+    border: grey 1px solid;
+    text-align: center;
+    padding: 5px;
+}
+
+@media screen and (max-width: 768px) {
+    .nav-list {
+        gap: 1.5rem;
+        width: 100%;
+    }
+
+    .header-container {
+        display: block;
+        justify-content: space-between;
+        align-items: center;
+        max-width: 1000px;
+        margin: -15px;
+    }
+
+    .header-container h2 {
+        text-align: center;
+        margin: 0px;
+    }
+}
